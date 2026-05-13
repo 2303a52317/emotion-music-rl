@@ -91,26 +91,21 @@ elif option == "📷 Use Camera":
 songs = {
 
     "happy": [
-        "songs/happy1.mp3",
-        "songs/happy2.mp3"
+        "songs/happy1.mp3"
     ],
 
     "sad": [
-        "songs/sad1.mp3",
-        "songs/sad2.mp3"
+        "songs/sad1.mp3"
     ],
 
     "angry": [
-        "songs/angry1.mp3",
-        "songs/angry2.mp3"
+        "songs/angry1.mp3"
     ],
 
     "neutral": [
-        "songs/neutral1.mp3",
-        "songs/neutral2.mp3"
+        "songs/neutral1.mp3"
     ]
 }
-
 # MAIN LOGIC
 if uploaded_file is not None:
 
